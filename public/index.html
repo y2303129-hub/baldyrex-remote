@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BALDYREX REMOTE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>BALDYREX</h1>
+<p>REMOTE CONNECTION SYSTEM</p>
+</header>
+
+<main>
+<section>
+<h2>Подключение</h2>
+
+<input id="room" placeholder="Код комнаты">
+
+<button id="controller">Подключиться</button>
+<button id="guest">Поделиться камерой</button>
+
+<p id="status">Ожидание подключения...</p>
+</section>
+
+<section id="cameraPanel" hidden>
+<h2>Разрешение камеры</h2>
+<p>Владелец телефона сам разрешает передачу.</p>
+<button id="startCamera">Разрешить камеру</button>
+<button id="stopCamera" disabled>Остановить</button>
+</section>
+
+<section>
+<h2>Видеопоток</h2>
+<video id="remoteVideo" autoplay playsinline controls></video>
+</section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
